@@ -1,0 +1,15 @@
+export const APPLICATION_PERMISSIONS = Object.freeze({
+  DASHBOARD_VIEW: 'dashboard.view',
+  APPLICATIONS_VIEW: 'applications.view',
+  APPLICATIONS_MANAGE: 'applications.manage',
+  EVENTS_VIEW: 'events.view',
+  EVENTS_MANAGE: 'events.manage',
+  WEBHOOKS_VIEW: 'webhooks.view',
+  API_VIEW: 'api.view',
+  MAPPINGS_MANAGE: 'mappings.manage',
+  LOGS_VIEW: 'logs.view',
+  MONITORING_VIEW: 'monitoring.view',
+  USERS_MANAGE: 'users.manage',
+  SECURITY_MANAGE: 'security.manage',
+  SETTINGS_MANAGE: 'settings.manage',
+});
